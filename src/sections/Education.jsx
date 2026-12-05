@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import logoUpn from "../assets/logo-upn.png";
 import "./Education.css";
 
 const academicAreas = [
@@ -38,10 +39,7 @@ function Education() {
           transition={{ duration: 0.6 }}
         >
           <div className="university-logo">
-            <img
-              src="/src/assets/logo-upn.png"
-              alt="Logo UPN Veteran Jawa Timur"
-            />
+            <img src={logoUpn} alt="Logo UPN Veteran Jawa Timur" />
           </div>
 
           <div className="university-content">
