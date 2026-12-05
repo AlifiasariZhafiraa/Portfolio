@@ -1,0 +1,269 @@
+/* ========================================
+   PROJECT PAGE
+======================================== */
+
+.projects-page {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 125px 0 100px;
+}
+
+/* BACK BUTTON */
+
+.back-home {
+  display: inline-block;
+  margin-bottom: 45px;
+  color: var(--gray);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.light-theme .back-home:hover {
+  color: #806600;
+}
+/* HEADER */
+
+.projects-header {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.projects-eyebrow {
+  display: inline-block;
+  padding: 7px 13px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 0, 0.35);
+  border-radius: 30px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.projects-header h1 {
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(45px, 7vw, 70px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -3px;
+  margin-bottom: 20px;
+}
+
+.projects-header h1 span {
+  color: var(--accent);
+}
+
+.projects-header p {
+  max-width: 550px;
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   PROJECT GRID
+======================================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.035);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.project-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* PROJECT IMAGE */
+
+.project-image {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  background: #292929;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+.project-image-number {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-view {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 9px 13px;
+  border-radius: 30px;
+  background: var(--accent);
+  color: #171717;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* CARD CONTENT */
+
+.project-card-content {
+  padding: 23px;
+}
+
+.project-category {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-card-content h2 {
+  margin: 12px 0;
+  color: var(--text);
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.project-card-content p {
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* TECHNOLOGY TAGS */
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.project-tech span {
+  padding: 7px 11px;
+  border: 1px solid rgba(255, 255, 0, 0.2);
+  border-radius: 30px;
+  color: var(--beige);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* ========================================
+   LIGHT MODE
+======================================== */
+
+.light-theme .projects-header h1,
+.light-theme .project-card-content h2 {
+  color: #171717;
+}
+
+.light-theme .projects-eyebrow,
+.light-theme .project-category {
+  color: #806600;
+}
+
+.light-theme .project-card {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .project-card:hover {
+  border-color: #806600;
+}
+
+.light-theme .project-view {
+  background: #806600;
+  color: #ffffff;
+}
+
+.light-theme .project-tech span {
+  color: #292929;
+  border-color: rgba(128, 102, 0, 0.25);
+}
+
+/* LIGHT MODE - COLOR CORRECTION */
+.light-theme .projects-eyebrow {
+  color: #806600;
+  border-color: rgba(128, 102, 0, 0.35);
+}
+
+.light-theme .projects-header h1 span {
+  color: #806600;
+}
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .projects-page {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 680px) {
+  .projects-page {
+    padding: 100px 0 75px;
+  }
+
+  .projects-header {
+    margin-bottom: 35px;
+  }
+
+  .projects-header h1 {
+    letter-spacing: -2px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-image {
+    height: 210px;
+  }
+}

@@ -1,0 +1,248 @@
+/* TECHNICAL CAPABILITIES SECTION */
+
+.capabilities-section {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 100px 0 110px;
+}
+
+/* HEADER */
+
+.capabilities-header {
+  max-width: 620px;
+  margin-bottom: 45px;
+}
+
+.capabilities-header .section-label {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 17px;
+  border: 1px solid rgba(255, 255, 0, 0.35);
+  border-radius: 30px;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.capabilities-header h2 {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(38px, 5vw, 54px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: var(--text);
+  margin: 0 0 20px;
+}
+
+.capabilities-header h2 span {
+  color: var(--accent);
+}
+
+.capabilities-description {
+  max-width: 560px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* GRID */
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* CARD */
+
+.capability-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 340px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.035);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.capability-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 0, 0.4);
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: 0 12px 35px rgba(255, 255, 0, 0.06);
+}
+
+.capability-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.capability-number {
+  color: var(--gray);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.capability-symbol {
+  color: var(--accent);
+  font-size: 20px;
+}
+
+.capability-category {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.capability-card h3 {
+  color: var(--text);
+  font-size: 21px;
+  line-height: 1.3;
+  margin-bottom: 14px;
+}
+
+.capability-text {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* TECHNOLOGY TAGS */
+
+.capability-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: auto;
+}
+
+.capability-skills span {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 13px;
+  border: 1px solid rgba(255, 255, 0, 0.2);
+  border-radius: 30px;
+  color: var(--beige);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  transition: all 0.3s ease;
+}
+
+.capability-skills span:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #171717;
+}
+
+/* LIGHT MODE */
+
+.light-theme .capabilities-header .section-label {
+  color: #806600;
+  border-color: rgba(128, 102, 0, 0.35);
+}
+
+.light-theme .capabilities-header h2 {
+  color: #171717;
+}
+
+.light-theme .capabilities-header h2 span,
+.light-theme .capability-category,
+.light-theme .capability-symbol {
+  color: #806600;
+}
+
+.light-theme .capability-card {
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .capability-card:hover {
+  border-color: #806600;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 35px rgba(128, 102, 0, 0.08);
+}
+
+.light-theme .capability-skills span {
+  color: #292929;
+  border-color: rgba(128, 102, 0, 0.25);
+}
+
+.light-theme .capability-skills span:hover {
+  background: #806600;
+  border-color: #806600;
+  color: #ffffff;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 680px) {
+  .capabilities-section {
+    padding: 75px 0;
+  }
+
+  .capabilities-header {
+    margin-bottom: 35px;
+  }
+
+  .capabilities-header h2 {
+    letter-spacing: -1px;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .capability-card {
+    min-height: 320px;
+    padding: 19px;
+  }
+
+  .capability-card h3 {
+    font-size: 18px;
+  }
+
+  .capability-skills {
+    gap: 7px;
+  }
+
+  .capability-skills span {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 420px) {
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card {
+    min-height: 280px;
+    padding: 24px;
+  }
+}

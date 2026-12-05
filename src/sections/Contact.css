@@ -1,0 +1,357 @@
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.contact-section {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 110px 0 100px;
+}
+
+/* ========================================
+   BACKGROUND GLOW
+======================================== */
+
+.contact-glow {
+  position: absolute;
+  z-index: -1;
+  width: 650px;
+  height: 550px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(255, 230, 0, 0.12) 0%,
+    rgba(255, 200, 0, 0.07) 35%,
+    transparent 70%
+  );
+  filter: blur(65px);
+  pointer-events: none;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.contact-content {
+  position: relative;
+  padding: 70px 50px 65px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* EYEBROW */
+
+.contact-eyebrow {
+  display: inline-block;
+  padding: 7px 13px;
+  margin-bottom: 27px;
+  border: 1px solid rgba(255, 255, 0, 0.4);
+  border-radius: 30px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+/* HEADING */
+
+.contact-content h2 {
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -3px;
+  margin-bottom: 28px;
+}
+
+.contact-content h2 span {
+  color: var(--accent);
+}
+
+/* DESCRIPTION */
+
+.contact-content p {
+  max-width: 550px;
+  color: var(--text);
+  opacity: 0.85;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  margin-top: 5px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.contact-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 38px;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 27px;
+  border-radius: 30px;
+  background: var(--accent);
+  color: #171717;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 0 22px rgba(255, 255, 0, 0.18);
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 32px rgba(255, 255, 0, 0.35);
+}
+
+.contact-project-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-project-link:hover {
+  color: var(--accent);
+  transform: translateX(4px);
+}
+
+/* ========================================
+   SOCIAL LINKS
+======================================== */
+
+/* SOCIAL ICONS */
+
+.contact-socials {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  color: var(--text);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.contact-socials svg {
+  width: 19px;
+  height: 19px;
+}
+
+.contact-socials a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  opacity: 1;
+  transform: translateY(-4px);
+  box-shadow: 0 5px 20px rgba(255, 255, 0, 0.12);
+}
+
+/* LIGHT MODE */
+
+.light-theme .contact-socials {
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .contact-socials a {
+  color: #292929;
+  border-color: rgba(23, 23, 23, 0.15);
+}
+
+.light-theme .contact-socials a:hover {
+  color: #806600;
+  border-color: #806600;
+  box-shadow: 0 5px 20px rgba(128, 102, 0, 0.12);
+}
+
+/* ========================================
+   LIGHT MODE
+======================================== */
+
+.light-theme .contact-glow {
+  background: radial-gradient(
+    ellipse,
+    rgba(255, 205, 0, 0.16) 0%,
+    rgba(255, 200, 0, 0.08) 35%,
+    transparent 70%
+  );
+}
+
+.light-theme .contact-content {
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .contact-eyebrow {
+  color: #806600;
+  border-color: rgba(128, 102, 0, 0.4);
+}
+
+.light-theme .contact-content h2 {
+  color: #171717;
+}
+
+.light-theme .contact-content h2 span {
+  color: #806600;
+}
+
+.light-theme .contact-content p {
+  color: #292929;
+  opacity: 0.9;
+}
+
+.light-theme .contact-button {
+  background: #806600;
+  color: #ffffff;
+  box-shadow: 0 0 20px rgba(128, 102, 0, 0.18);
+}
+
+.light-theme .contact-button:hover {
+  box-shadow: 0 0 30px rgba(128, 102, 0, 0.3);
+}
+
+.light-theme .contact-project-link {
+  color: #292929;
+}
+
+.light-theme .contact-project-link:hover,
+.light-theme .contact-socials a:hover {
+  color: #806600;
+}
+
+.light-theme .contact-socials {
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .contact-socials a {
+  color: #292929;
+  opacity: 0.8;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .contact-section {
+    width: 100%;
+  }
+
+  .contact-glow {
+    width: 550px;
+    height: 500px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 680px) {
+  .contact-section {
+    padding: 75px 0 70px;
+  }
+
+  .contact-glow {
+    width: 110%;
+    height: 450px;
+    filter: blur(55px);
+  }
+
+  .contact-content {
+    padding: 48px 25px 40px;
+    border-radius: 20px;
+  }
+
+  .contact-eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .contact-content h2 {
+    font-size: clamp(42px, 10vw, 58px);
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+  }
+
+  .contact-content p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .contact-actions {
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  .contact-button {
+    padding: 14px 23px;
+    font-size: 12px;
+  }
+
+  .contact-project-link {
+    font-size: 12px;
+  }
+
+  .contact-socials {
+    gap: 20px;
+    margin-top: 40px;
+    padding-top: 22px;
+  }
+
+  .contact-socials a {
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .contact-content {
+    padding: 40px 20px 35px;
+  }
+
+  .contact-content h2 {
+    font-size: 39px;
+  }
+
+  .contact-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contact-socials {
+    gap: 16px;
+  }
+}

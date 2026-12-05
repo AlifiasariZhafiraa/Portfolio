@@ -1,0 +1,472 @@
+/* EDUCATION SECTION */
+
+.education-section {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 100px 0 110px;
+}
+
+.education-header {
+  max-width: 620px;
+  margin-bottom: 45px;
+}
+
+.education-eyebrow {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 17px;
+  border: 1px solid rgba(255, 255, 0, 0.35);
+  border-radius: 30px;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.education-header h2 {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(38px, 5vw, 54px);
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.education-header p {
+  max-width: 560px;
+  margin-top: 12px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* BENTO GRID */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.edu-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.035);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 0, 0.4);
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.university-card {
+  grid-column: span 8;
+  min-height: 205px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.university-logo {
+  flex-shrink: 0;
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #ffffff;
+  padding: 9px;
+  overflow: hidden;
+}
+
+.university-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.university-content {
+  min-width: 0;
+}
+
+.edu-label {
+  display: block;
+  color: var(--gray);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.university-content h3 {
+  margin-top: 10px;
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.university-degree {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.university-faculty {
+  margin-top: 8px;
+  color: var(--gray);
+  font-size: 10px;
+}
+
+.edu-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.edu-tags span {
+  padding: 6px 9px;
+  border: 1px solid rgba(255, 255, 0, 0.15);
+  border-radius: 20px;
+  color: var(--beige);
+  font-size: 9px;
+  transition: all 0.3s ease;
+}
+
+.edu-tags span:hover {
+  background: var(--accent);
+  color: #171717;
+}
+
+/* DEGREE CARD */
+
+.degree-card {
+  grid-column: span 4;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.edu-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.edu-symbol {
+  color: var(--accent);
+  font-size: 17px;
+}
+
+.degree-card h3 {
+  margin-top: 15px;
+  font-size: 52px;
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.degree-caption {
+  margin-top: 7px;
+  color: var(--gray);
+  font-size: 11px;
+}
+
+.degree-line {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--gray);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* GPA CARD */
+
+.gpa-display {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-top: 17px;
+}
+
+.gpa-score {
+  font-size: clamp(42px, 4vw, 52px);
+  font-weight: 700;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+.gpa-total {
+  color: var(--gray);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.gpa-progress {
+  width: 100%;
+  height: 5px;
+  margin-top: 18px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.gpa-progress-fill {
+  width: 95.25%;
+  height: 100%;
+  border-radius: 10px;
+  background: var(--accent);
+  box-shadow: 0 0 12px rgba(255, 255, 0, 0.35);
+}
+
+.gpa-caption {
+  margin-top: 13px;
+  max-width: 220px;
+  color: var(--gray);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* LIGHT MODE */
+
+.light-theme .gpa-progress {
+  background: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .gpa-progress-fill {
+  background: #806600;
+  box-shadow: none;
+}
+
+/* SMALL CARDS */
+
+.small-edu-card {
+  grid-column: span 4;
+  min-height: 150px;
+}
+
+.small-edu-card h3 {
+  margin-top: 22px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.small-edu-card p {
+  margin-top: 7px;
+  color: var(--gray);
+  font-size: 11px;
+}
+
+.edu-status {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border: 1px solid rgba(0, 220, 140, 0.25);
+  border-radius: 20px;
+  background: rgba(0, 220, 140, 0.08);
+  color: #00dca0;
+  font-size: 9px;
+}
+
+/* THESIS */
+
+.thesis-card {
+  grid-column: span 12;
+  padding: 28px;
+}
+
+.thesis-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.thesis-heading p {
+  margin-top: 5px;
+  color: var(--gray);
+  font-size: 10px;
+}
+
+.thesis-number {
+  color: var(--accent);
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.thesis-divider {
+  height: 1px;
+  margin: 22px 0;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.thesis-card h3 {
+  max-width: 750px;
+  font-size: clamp(17px, 2.3vw, 23px);
+  line-height: 1.5;
+}
+
+.thesis-description {
+  max-width: 850px;
+  margin-top: 13px;
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* LIGHT MODE */
+
+.light-theme .education-eyebrow {
+  color: #806600;
+  border-color: rgba(128, 102, 0, 0.35);
+}
+
+.light-theme .education-header h2 {
+  color: #171717;
+}
+
+.light-theme .edu-card {
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .edu-card:hover {
+  border-color: #806600;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.light-theme .university-logo {
+  background: #806600;
+  color: white;
+}
+
+.light-theme .edu-tags span {
+  color: #292929;
+  border-color: rgba(128, 102, 0, 0.25);
+}
+
+.light-theme .edu-tags span:hover {
+  background: #806600;
+  color: white;
+}
+
+.light-theme .edu-symbol,
+.light-theme .thesis-number {
+  color: #806600;
+}
+
+.light-theme .degree-line,
+.light-theme .thesis-divider {
+  border-color: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .degree-line {
+  border-top: 1px solid rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .thesis-divider {
+  background: rgba(23, 23, 23, 0.12);
+}
+
+.light-theme .thesis-card h3,
+.light-theme .degree-card h3,
+.light-theme .small-edu-card h3,
+.light-theme .university-content h3 {
+  color: #171717;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .university-card {
+    grid-column: span 7;
+  }
+
+  .degree-card {
+    grid-column: span 5;
+  }
+}
+
+@media (max-width: 680px) {
+  .education-section {
+    padding: 75px 0;
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .university-card,
+  .thesis-card {
+    grid-column: span 2;
+  }
+
+  .degree-card,
+  .small-edu-card {
+    grid-column: span 1;
+  }
+
+  .university-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .degree-card {
+    min-height: 175px;
+  }
+
+  .small-edu-card {
+    min-height: 145px;
+    padding: 19px;
+  }
+
+  .small-edu-card h3 {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 420px) {
+  .university-card,
+  .degree-card,
+  .small-edu-card,
+  .thesis-card {
+    grid-column: span 2;
+  }
+
+  .university-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .university-logo {
+    width: 58px;
+    height: 58px;
+    font-size: 18px;
+  }
+
+  .thesis-card {
+    padding: 22px;
+  }
+}
+
+.light-theme .portfolio::after {
+  opacity: 0.7;
+  background: radial-gradient(
+    circle,
+    rgba(255, 204, 0, 0.18) 0%,
+    rgba(255, 204, 0, 0.07) 35%,
+    transparent 70%
+  );
+}
