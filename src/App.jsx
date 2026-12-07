@@ -7,6 +7,7 @@ import {
   Link,
   useLocation,
 } from "react-router-dom";
+import { Sun, Moon } from "lucide-react";
 import "./App.css";
 
 import Home from "./pages/Home";
@@ -88,7 +89,11 @@ function App() {
               }}
               transition={{ duration: 0.45, ease: "easeOut" }}
             >
-              {theme === "dark" ? "☀" : "☾"}
+              {theme === "dark" ? (
+                <Sun size={20} strokeWidth={1.8} />
+              ) : (
+                <Moon size={20} strokeWidth={1.8} />
+              )}
             </motion.span>
           </motion.button>
         </motion.nav>

@@ -16,6 +16,8 @@
 
 .education-eyebrow {
   display: inline-flex;
+  align-items: center;
+  gap: 7px;
   padding: 6px 12px;
   margin-bottom: 17px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -101,10 +103,18 @@
 
 .edu-label {
   display: inline-flex;
+  align-items: center;
+  gap: 7px;
   color: var(--gray);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1px;
+}
+
+.edu-inline-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
 }
 
 .university-content h3 {

@@ -20,6 +20,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  line-height: 1;
   padding: 6px 12px;
   margin-bottom: 17px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -106,8 +107,7 @@
 }
 
 .skill-inline-icon {
-  display: inline-block;
-  vertical-align: middle;
+  display: block;
   flex-shrink: 0;
 }
 
