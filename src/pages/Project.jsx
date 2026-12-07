@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
+import { ArrowLeft, Asterisk, ArrowUpRight } from "lucide-react";
 import { projects } from "../data/projects";
 import "./Project.css";
 
@@ -7,7 +8,8 @@ function Project() {
   return (
     <section className="projects-page">
       <Link to="/" className="back-home">
-        ← Back to Home
+        <ArrowLeft size={15} strokeWidth={2} />
+        Back to Home
       </Link>
 
       <motion.div
@@ -16,7 +18,14 @@ function Project() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
       >
-        <span className="projects-eyebrow">✳ PORTFOLIO / SELECTED WORKS</span>
+        <span className="projects-eyebrow">
+          <Asterisk
+            size={15}
+            strokeWidth={2.5}
+            className="projects-inline-icon"
+          />
+          PORTFOLIO
+        </span>
 
         <h1>
           Things I've <span>Built.</span>
@@ -49,7 +58,10 @@ function Project() {
 
                 <span className="project-image-number">{project.number}</span>
 
-                <span className="project-view">VIEW PROJECT ↗</span>
+                <span className="project-view">
+                  VIEW PROJECT
+                  <ArrowUpRight size={14} strokeWidth={2} />
+                </span>
               </div>
 
               <div className="project-card-content">

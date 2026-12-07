@@ -1,4 +1,6 @@
 import { motion } from "motion/react";
+import { Asterisk, MapPin, Sigma, BookOpen } from "lucide-react";
+
 import logoUpn from "../assets/logo-upn.png";
 import "./Education.css";
 
@@ -19,8 +21,13 @@ function Education() {
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <span className="education-eyebrow">✳ ACADEMIC</span>
+        <span className="education-eyebrow">
+          <Asterisk className="edu-inline-icon" size={15} />
+          ACADEMIC
+        </span>
+
         <h2>Education</h2>
+
         <p>
           Grounded in information systems, combining analytical thinking,
           technology, and digital problem-solving to create meaningful
@@ -43,7 +50,10 @@ function Education() {
           </div>
 
           <div className="university-content">
-            <span className="edu-label">📍 SURABAYA, INDONESIA</span>
+            <span className="edu-label">
+              <MapPin className="edu-inline-icon" size={14} />
+              SURABAYA, INDONESIA
+            </span>
 
             <h3>
               Universitas Pembangunan Nasional
@@ -75,7 +85,9 @@ function Education() {
         >
           <div className="edu-card-top">
             <span className="edu-label">CUMULATIVE GPA</span>
-            <span className="edu-symbol">Σ</span>
+            <span className="edu-symbol">
+              <Sigma size={23} strokeWidth={1.8} />
+            </span>
           </div>
 
           <div className="gpa-display">
@@ -100,9 +112,17 @@ function Education() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.15 }}
         >
-          <span className="edu-label">✳ GRADUATION</span>
+          <span className="edu-label">
+            <Asterisk className="edu-inline-icon" size={15} />
+            GRADUATION
+          </span>
+
           <h3>2026</h3>
-          <span className="edu-status">● Graduated</span>
+
+          <span className="edu-status">
+            <span className="edu-status-dot"></span>
+            Graduated
+          </span>
         </motion.div>
 
         {/* ACADEMIC FOCUS CARD */}
@@ -113,7 +133,11 @@ function Education() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <span className="edu-label">✳ ACADEMIC BACKDROUND</span>
+          <span className="edu-label">
+            <Asterisk className="edu-inline-icon" size={15} />
+            ACADEMIC BACKDROUND
+          </span>
+
           <h3>Information Systems</h3>
           <p>Technology · Business · Digital Solutions</p>
         </motion.div>
@@ -126,7 +150,11 @@ function Education() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.25 }}
         >
-          <span className="edu-label">✳ CORE KNOWLEDGE</span>
+          <span className="edu-label">
+            <Asterisk className="edu-inline-icon" size={15} />
+            CORE KNOWLEDGE
+          </span>
+
           <h3>Development & Data</h3>
           <p>Programming · Analytics · System Development</p>
         </motion.div>
@@ -141,7 +169,11 @@ function Education() {
         >
           <div className="thesis-heading">
             <div>
-              <span className="edu-label">▣ UNDERGRADUATE THESIS</span>
+              <span className="edu-label">
+                <BookOpen className="edu-inline-icon" size={15} />
+                UNDERGRADUATE THESIS
+              </span>
+
               <p>Final Academic Work</p>
             </div>
           </div>

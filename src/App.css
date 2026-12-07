@@ -397,9 +397,12 @@
 
 .btn-primary,
 .btn-secondary {
-  display: inline-block;
-  padding: 15px 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 
+  padding: 15px 23px;
   border-radius: 30px;
   font-size: 12px;
 
@@ -420,6 +423,11 @@
   box-shadow:
     0 0 18px rgba(255, 255, 0, 0.6),
     0 0 35px rgba(255, 255, 0, 0.3);
+}
+
+.btn-primary svg,
+.btn-secondary svg {
+  flex-shrink: 0;
 }
 
 .btn-secondary {
@@ -549,6 +557,10 @@
 }
 
 .marquee-track b {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+
   margin-left: 28px;
   color: #ffff00;
 }

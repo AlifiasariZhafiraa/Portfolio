@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { Asterisk } from "lucide-react";
 import "./Skill.css";
 
 const capabilities = [
@@ -38,7 +39,8 @@ function TechnicalCapabilities() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          ✳ WHAT I DO
+          <Asterisk size={15} strokeWidth={2.5} className="skill-inline-icon" />
+          WHAT I DO
         </motion.p>
 
         <motion.h2
@@ -73,7 +75,9 @@ function TechnicalCapabilities() {
           >
             <div className="capability-top">
               <span className="capability-number">{item.number}</span>
-              <span className="capability-symbol">✳</span>
+              <span className="capability-symbol">
+                <Asterisk size={20} strokeWidth={2} />
+              </span>
             </div>
 
             <p className="capability-category">{item.category}</p>

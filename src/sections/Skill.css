@@ -17,7 +17,9 @@
 }
 
 .capabilities-header .section-label {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding: 6px 12px;
   margin-bottom: 17px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -96,8 +98,17 @@
 }
 
 .capability-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--accent);
   font-size: 20px;
+}
+
+.skill-inline-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
 }
 
 .capability-category {

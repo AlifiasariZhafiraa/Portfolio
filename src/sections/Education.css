@@ -15,7 +15,7 @@
 }
 
 .education-eyebrow {
-  display: inline-block;
+  display: inline-flex;
   padding: 6px 12px;
   margin-bottom: 17px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -100,7 +100,7 @@
 }
 
 .edu-label {
-  display: block;
+  display: inline-flex;
   color: var(--gray);
   font-size: 9px;
   font-weight: 700;
@@ -164,8 +164,10 @@
 }
 
 .edu-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--accent);
-  font-size: 17px;
 }
 
 .degree-card h3 {
@@ -269,7 +271,9 @@
 }
 
 .edu-status {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   margin-top: 12px;
   padding: 6px 10px;
   border: 1px solid rgba(0, 220, 140, 0.25);
@@ -277,6 +281,15 @@
   background: rgba(0, 220, 140, 0.08);
   color: #00dca0;
   font-size: 9px;
+}
+
+.edu-status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 /* THESIS */

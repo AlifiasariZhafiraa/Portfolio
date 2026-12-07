@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { Asterisk } from "lucide-react";
 import "./Experience.css";
 
 const experiences = [
@@ -63,10 +64,19 @@ function Experience() {
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <span className="experience-eyebrow">✳ CAREER PATHWAY</span>
+        <span className="experience-eyebrow">
+          <Asterisk
+            size={15}
+            strokeWidth={2.5}
+            className="experience-inline-icon"
+          />
+          CAREER PATHWAY
+        </span>
+
         <h2>
           <span>Experience.</span>
         </h2>
+
         <p>
           Hands-on experience in software development, data analytics, and
           building digital solutions through industry internships.

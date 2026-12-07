@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
+import { Asterisk, ArrowUpRight, ArrowRight } from "lucide-react";
 import "./Contact.css";
 
 function Contact() {
@@ -14,7 +15,14 @@ function Contact() {
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <span className="contact-eyebrow">✳ LET'S CONNECT</span>
+        <span className="contact-eyebrow">
+          <Asterisk
+            size={15}
+            strokeWidth={2.5}
+            className="contact-inline-icon"
+          />
+          LET'S CONNECT
+        </span>
 
         <h2>
           Let's Create
@@ -32,11 +40,13 @@ function Contact() {
             href="mailto:alifiasarizhafira@gmail.com"
             className="contact-button"
           >
-            Get In Touch ↗
+            Get In Touch
+            <ArrowUpRight size={16} strokeWidth={2} />
           </a>
 
           <Link to="/projects" className="contact-project-link">
-            See My Projects →
+            See My Projects
+            <ArrowRight size={15} strokeWidth={2} />
           </Link>
         </div>
 

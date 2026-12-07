@@ -12,7 +12,9 @@
 /* BACK BUTTON */
 
 .back-home {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 45px;
   color: var(--gray);
   font-size: 13px;
@@ -37,7 +39,9 @@
 }
 
 .projects-eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding: 7px 13px;
   margin-bottom: 20px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -136,6 +140,9 @@
   position: absolute;
   right: 15px;
   bottom: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding: 9px 13px;
   border-radius: 30px;
   background: var(--accent);

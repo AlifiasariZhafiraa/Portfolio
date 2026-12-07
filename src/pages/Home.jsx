@@ -1,5 +1,7 @@
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
+import { ArrowUpRight, Asterisk } from "lucide-react";
+
 import Education from "../sections/Education";
 import Skill from "../sections/Skill";
 import Experience from "../sections/Experience";
@@ -85,7 +87,8 @@ function Home() {
               whileHover={{ scale: 1.06, y: -4 }}
               whileTap={{ scale: 0.96 }}
             >
-              Explore My Work ↗
+              Explore My Work
+              <ArrowUpRight size={16} strokeWidth={2} className="button-icon" />
             </MotionLink>
 
             <motion.a
@@ -144,7 +147,10 @@ function Home() {
         <div className="marquee-track">
           {[...skills, ...skills].map((skill, index) => (
             <span key={index}>
-              {skill} <b>✳</b>
+              {skill}
+              <b>
+                <Asterisk size={15} strokeWidth={2.5} />
+              </b>
             </span>
           ))}
         </div>

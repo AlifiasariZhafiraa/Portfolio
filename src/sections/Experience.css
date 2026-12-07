@@ -17,7 +17,9 @@
 }
 
 .experience-eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding: 6px 12px;
   margin-bottom: 17px;
   border: 1px solid rgba(255, 255, 0, 0.35);
@@ -26,6 +28,12 @@
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.5px;
+}
+
+.experience-inline-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
 }
 
 .experience-header h2 {
