@@ -88,10 +88,13 @@ function Experience() {
           <motion.article
             className="experience-card"
             key={item.number}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: index * 0.15 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{
+              duration: 0.6,
+              delay: index * 0.15,
+            }}
           >
             <div className="experience-number">{item.number}</div>
 

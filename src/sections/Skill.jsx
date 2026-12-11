@@ -67,10 +67,13 @@ function TechnicalCapabilities() {
           <motion.article
             className="capability-card"
             key={item.number}
-            initial={{ opacity: 0, y: 35 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: index * 0.15 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{
+              duration: 0.6,
+              delay: index * 0.15,
+            }}
             whileHover={{ y: -7 }}
           >
             <div className="capability-top">

@@ -11,15 +11,16 @@ const academicAreas = [
 ];
 
 function Education() {
+  const isMobile = window.matchMedia("(max-width: 680px)").matches;
   return (
     <section className="education-section" id="about">
       {/* HEADER */}
       <motion.div
         className="education-header"
-        initial={{ opacity: 0, y: 25 }}
+        initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.7 }}
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
       >
         <span className="education-eyebrow">
           <Asterisk className="edu-inline-icon" size={15} />
@@ -40,10 +41,10 @@ function Education() {
         {/* UNIVERSITY CARD */}
         <motion.div
           className="edu-card university-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <div className="university-logo">
             <img src={logoUpn} alt="Logo UPN Veteran Jawa Timur" />
@@ -78,10 +79,10 @@ function Education() {
         {/* CUMULATIVE GPA CARD */}
         <motion.div
           className="edu-card degree-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.1 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <div className="edu-card-top">
             <span className="edu-label">CUMULATIVE GPA</span>
@@ -107,10 +108,10 @@ function Education() {
         {/* GRADUATION CARD */}
         <motion.div
           className="edu-card small-edu-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.15 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <span className="edu-label">
             <Asterisk className="edu-inline-icon" size={15} />
@@ -128,10 +129,10 @@ function Education() {
         {/* ACADEMIC FOCUS CARD */}
         <motion.div
           className="edu-card small-edu-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <span className="edu-label">
             <Asterisk className="edu-inline-icon" size={15} />
@@ -145,10 +146,10 @@ function Education() {
         {/* TECHNICAL FOCUS CARD */}
         <motion.div
           className="edu-card small-edu-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.25 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <span className="edu-label">
             <Asterisk className="edu-inline-icon" size={15} />
@@ -162,10 +163,10 @@ function Education() {
         {/* THESIS CARD */}
         <motion.div
           className="edu-card thesis-card"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: isMobile ? 0 : 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7, delay: 0.1 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.6, delay: isMobile ? 0 : 0 }}
         >
           <div className="thesis-heading">
             <div>
