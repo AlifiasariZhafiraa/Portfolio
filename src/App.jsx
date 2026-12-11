@@ -13,6 +13,7 @@ import "./App.css";
 import Home from "./pages/Home";
 import Project from "./pages/Project";
 import ProjectDetail from "./pages/ProjectDetail";
+import { Analytics } from "@vercel/analytics/react";
 
 function ScrollToSection() {
   const location = useLocation();
@@ -105,6 +106,8 @@ function App() {
           <Route path="/projects/:projectId" element={<ProjectDetail />} />
         </Routes>
       </div>
+
+      <Analytics />
     </BrowserRouter>
   );
 }
