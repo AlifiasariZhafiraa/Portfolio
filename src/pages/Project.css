@@ -96,9 +96,11 @@
     background 0.35s ease;
 }
 
-.project-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--accent);
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+  }
 }
 
 .project-card-link {
@@ -123,8 +125,10 @@
   transition: transform 0.5s ease;
 }
 
-.project-card:hover .project-image img {
-  transform: scale(1.05);
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover .project-image img {
+    transform: scale(1.05);
+  }
 }
 
 .project-image-number {
@@ -215,8 +219,10 @@
   border-color: rgba(23, 23, 23, 0.12);
 }
 
-.light-theme .project-card:hover {
-  border-color: #806600;
+@media (hover: hover) and (pointer: fine) {
+  .light-theme .project-card:hover {
+    border-color: #806600;
+  }
 }
 
 .light-theme .project-view {

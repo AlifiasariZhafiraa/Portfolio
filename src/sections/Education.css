@@ -64,10 +64,12 @@
     background 0.35s ease;
 }
 
-.edu-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(255, 255, 0, 0.4);
-  background: rgba(255, 255, 255, 0.055);
+@media (hover: hover) and (pointer: fine) {
+  .edu-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 0, 0.4);
+    background: rgba(255, 255, 255, 0.055);
+  }
 }
 
 .university-card {
@@ -363,9 +365,11 @@
   border-color: rgba(23, 23, 23, 0.12);
 }
 
-.light-theme .edu-card:hover {
-  border-color: #806600;
-  background: rgba(255, 255, 255, 0.85);
+@media (hover: hover) and (pointer: fine) {
+  .light-theme .edu-card:hover {
+    border-color: #806600;
+    background: rgba(255, 255, 255, 0.85);
+  }
 }
 
 .light-theme .university-logo {
@@ -492,4 +496,11 @@
     rgba(255, 204, 0, 0.07) 35%,
     transparent 70%
   );
+}
+
+@media (max-width: 680px) {
+  .education-header,
+  .edu-card {
+    transform: none !important;
+  }
 }

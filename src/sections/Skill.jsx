@@ -74,7 +74,6 @@ function TechnicalCapabilities() {
               duration: 0.6,
               delay: index * 0.15,
             }}
-            whileHover={{ y: -7 }}
           >
             <div className="capability-top">
               <span className="capability-number">{item.number}</span>

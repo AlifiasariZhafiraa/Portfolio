@@ -83,11 +83,13 @@
     box-shadow 0.35s ease;
 }
 
-.experience-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(255, 255, 0, 0.4);
-  background: rgba(255, 255, 255, 0.055);
-  box-shadow: 0 12px 35px rgba(255, 255, 0, 0.06);
+@media (hover: hover) and (pointer: fine) {
+  .experience-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 0, 0.4);
+    background: rgba(255, 255, 255, 0.055);
+    box-shadow: 0 12px 35px rgba(255, 255, 0, 0.06);
+  }
 }
 
 /* NUMBER */
@@ -193,10 +195,12 @@
   border-color: rgba(23, 23, 23, 0.12);
 }
 
-.light-theme .experience-card:hover {
-  border-color: #806600;
-  background: rgba(255, 255, 255, 0.85);
-  box-shadow: 0 12px 35px rgba(128, 102, 0, 0.08);
+@media (hover: hover) and (pointer: fine) {
+  .light-theme .experience-card:hover {
+    border-color: #806600;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 12px 35px rgba(128, 102, 0, 0.08);
+  }
 }
 
 .light-theme .experience-skills span {
